@@ -1,0 +1,3 @@
+K de prueba: 736 (de ellos 681 son primeras activaciones de familias de nivel >= 3)
+nodos comprobados por nivel: {1: 722, 2: 1076, 3: 1340, 4: 1522, 5: 1509, 6: 1407, 7: 1176, 8: 939}
+desajustes: 0

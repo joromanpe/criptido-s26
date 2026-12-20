@@ -1,0 +1,4 @@
+nivel 1: 2 familias, densidad 3/4 ~ 750000, max M 4, max K0 7
+nivel 2: 7 familias, densidad 269/360 ~ 747222, max M 60, max K0 67
+nivel 3: 23 familias, densidad 7311553/12530700 ~ 583491, max M 3900, max K0 1447
+nivel 4: 90 familias, densidad 13969149647113/29472112419750 ~ 473978, max M 253500, max K0 219847

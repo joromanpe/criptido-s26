@@ -1,0 +1,16 @@
+CRIPTIDO-S26 r02 — Verificacion de preimagenes de puertas D_K (Gemini)
+========================================================================
+[1] Monotonia y preimagenes_exactas == fuerza bruta para T < 32768: OK
+[2] Rama o = 3: ninguna solucion para puertas D_K (v = 0..500): OK
+[3] Cotas |S_1| < d (v=5..500) y |S_2| < d (v=0, 6..500): OK
+[4] Teorema verificado en las 373 puertas D_K con K <= 500 (grado max = 2): OK
+    par, v=0 (K=0 mod 6, K>=6)      :  83 casos | primero: K= 6, v=0, o=29
+    par, v=1 (K=2 mod 4, K>=6)      : 124 casos | primero: K= 6, v=1, o=17
+    par, v=2 (K=14 mod 18)          :  28 casos | primero: K=14, v=2, o=2427
+    par, v=3 (K=4 mod 8, K>=12)     :  62 casos | primero: K=12, v=3, o=321
+    3mod4, v=1 (K=11 mod 20)        :  25 casos | primero: K=11, v=1, o=655
+    3mod4, v=2 (K=3 mod 12, K>=15)  :  41 casos | primero: K=15, v=2, o=5825
+    3mod4, v=5 (K=7 mod 60, K>=67)  :   8 casos | primero: K=67, v=5, o=3632589602207419395
+[5] Fronteras excluidas: K=4,v=3 -> o=1 (sin preimagen); K=7,v=5 -> o=3 (f(96)=104!=102): OK
+========================================================================
+FIN verificacion r02

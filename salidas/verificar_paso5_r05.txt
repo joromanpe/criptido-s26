@@ -1,0 +1,26 @@
+CRIPTIDO-S26 r05 — Generador exacto del arbol de parada, niveles 1..4 (Gemini)
+==============================================================================
+[1] Niveles generados y densidades asintoticas exactas (Fraction):
+    Nivel 1:  2 familias | densidad = 3/4 = 0.7500000000...
+             (max M = 4, max K0 = 7)
+    Nivel 2:  7 familias | densidad = 269/360 = 0.7472222222...
+             (max M = 60, max K0 = 67)
+    Nivel 3: 23 familias | densidad = 7311553/12530700 = 0.5834911856...
+             (max M = 3900, max K0 = 1447)
+    Nivel 4: 90 familias | densidad = 13969149647113/29472112419750 = 0.4739785682...
+             (max M = 253500, max K0 = 219847)
+    Valores de control: nivel 1 == 3/4 y nivel 2 == 269/360: OK
+[2] Consistencia de las 122 familias (f^n(Q(K0))=2^K0) y 0 nodos o=3 en todo K>=1: OK
+[3] Contraste fuerza bruta vs familias para todo K en [200, 400] (201 valores): OK
+    Coincidencia exacta K a K (tanto en numero de nodos como en el conjunto exacto de nodos):
+    Nivel 1: total nodos = 151 | media = 151/201 = 0.751243 | max/K = 1
+    Nivel 2: total nodos = 149 | media = 149/201 = 0.741293 | max/K = 2
+    Nivel 3: total nodos = 112 | media = 112/201 = 0.557213 | max/K = 3
+    Nivel 4: total nodos =  91 | media = 91/201 = 0.452736 | max/K = 5
+[4] Media de las familias en K in [200, 600] (401 valores, contraste orientativo):
+    Nivel 1: 301/401 = 0.750623 (densidad asintotica = 0.750000)
+    Nivel 2: 298/401 = 0.743142 (densidad asintotica = 0.747222)
+    Nivel 3: 230/401 = 0.573566 (densidad asintotica = 0.583491)
+    Nivel 4: 184/401 = 0.458852 (densidad asintotica = 0.473978)
+==============================================================================
+FIN verificacion r05

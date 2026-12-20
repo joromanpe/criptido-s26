@@ -1,0 +1,12 @@
+CRIPTIDO-S26 r01 base
+======================================================================
+[1/Monotonia] f(Q) > Q para todo Q en [2, 2^18) que no es potencia de 2: OK
+[2/Preimagenes] formula cerrada == fuerza bruta para todo T < 2^18: OK
+[3/Puertas] para todo K par en [4, 198], (2^(K+1)+1)/3 es preimagen impar de 2^K: OK
+[4/Arboles] nodos del arbol inverso de 2^K, K = 1..60:
+    [1, 1, 1, 2, 1, 7, 2, 2, 1, 9, 3, 5, 1, 14, 3, 2, 1, 8, 2, 14, 1, 3, 2, 3, 1, 3, 3, 4, 1, 11, 3, 5, 1, 5, 2, 18, 1, 3, 4, 2, 1, 6, 2, 7, 1, 4, 2, 3, 1, 5, 12, 4, 1, 19, 2, 2, 1, 3, 2, 9]
+    total de semillas que paran por debajo de 2^11 (deben ser 30, como en r00): 30
+[5/Lema de las puertas] para K = 1..2000, las preimagenes de 2^K son exactamente:
+    K par >= 4: (2^(K+1)+1)/3  |  K = 3 mod 4, K >= 7: 2(2^(K+1)-1)/5  |  K = 1 mod 4 (o K < 4, K = 3): ninguna. OK
+======================================================================
+FIN r01 base

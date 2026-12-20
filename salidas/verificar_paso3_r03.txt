@@ -1,0 +1,26 @@
+CRIPTIDO-S26 r03 — Verificacion de preimagenes de T = 3*2^K (Gemini)
+========================================================================
+[1] Monotonia y preimagenes_exactas == fuerza bruta para T < 32768: OK
+[2] Rama o = 3: solo v=0 (Q=3, f(3)=6=3*2^1) para v = 0..500: OK
+[3] Cota |S| < 2d y desigualdades auxiliares verificadas para v = 0..500: OK
+[4] Teorema verificado para todo K = 0..500 (501 valores): OK
+    v=1 (K=0 mod 4, K>=4)         : 125
+    v=2 (K impar, K>=3)           : 249
+    v=3 (K=5 mod 8)               :  62
+    o=3 (Q=3, K=1)                :   1
+    sin preimagen                 : 126
+    dos preimagenes (K=5 mod 8)   :  62
+[5] Resumen explicito para K = 0..10:
+    K= 0 (3*2^K=   3): ninguna
+    K= 1 (3*2^K=   6): Q=3 (v=0, o=3)
+    K= 2 (3*2^K=  12): ninguna
+    K= 3 (3*2^K=  24): Q=20 (v=2, o=5)
+    K= 4 (3*2^K=  48): Q=38 (v=1, o=19)
+    K= 5 (3*2^K=  96): Q=84 (v=2, o=21), Q=88 (v=3, o=11)
+    K= 6 (3*2^K= 192): ninguna
+    K= 7 (3*2^K= 384): Q=340 (v=2, o=85)
+    K= 8 (3*2^K= 768): Q=614 (v=1, o=307)
+    K= 9 (3*2^K=1536): Q=1364 (v=2, o=341)
+    K=10 (3*2^K=3072): ninguna
+========================================================================
+FIN verificacion r03

@@ -1,0 +1,13 @@
+CRIPTIDO-S26 r00 — maquina 1RB1LA_0LC0RC_1LE1RD_1RE1RC_1LF0LA_---1LE
+==============================================================================
+[1/Maquina] 20000000 pasos sin parar; 46 configuraciones 1^m E> 1^n; las 44 transiciones cumplen las reglas de Yuan
+    (unica excepcion: el transitorio inicial (2,0) -> (0,3), anterior al regimen de las reglas)
+[2/Reduccion] las 24 configuraciones (n,2) de la maquina siguen exactamente Q -> f(Q) con Q = n+3, desde Q=5
+[3/Forma cerrada] f(Q) = Q + v2(Q) + (o-1)/2 (o>=5), Q + v2(Q) + 3 (o=3), para si o=1: comprobado para 199998 valores de n
+[4/Orbita de 5] 300000 iteraciones de f sin parar; nunca o=1; veces con o=3: 0; v2 maximo: 17; tamano final: 36285 cifras
+[5/Heuristica] c=1: crecimiento logaritmico medio por paso ~ 0.278315 (factor ~ 1.32090)
+[5/Heuristica] c=3: crecimiento logaritmico medio por paso ~ 0.652354 (factor ~ 1.92005)
+[6/Cuenca] Q0 en [2,2000]: 30 paran (tocan 2^k), 1969 superan 2^256 sin parar; 5 esta entre las que no paran: True
+    primeras que paran: [2, 4, 8, 11, 14, 16, 18, 23, 29, 32, 34, 43, 64, 102, 128, 171, 182, 206, 228, 256]
+==============================================================================
+FIN r00

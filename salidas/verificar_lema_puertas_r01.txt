@@ -1,0 +1,21 @@
+CRIPTIDO-S26 r01 — Verificacion del Lema de las puertas (Gemini)
+====================================================================
+[1] Monotonia y preimagenes_exactas == fuerza bruta para todo T < 65536: OK
+[2] Rama o = 3: 3*2^v + v + 3 no es potencia de 2 para v = 0..500: OK
+[3] Cota estricta |+-2^j + 1 - 2v| < 2^(v+1) + 1 para v = 0..500: OK
+[4] Lema de las puertas verificado para K = 0..500: OK
+    K par >= 4 (v=0): 249 | K = 3 mod 4 >= 7 (v=1): 124 | sin puerta: 128
+[5] Resumen explicito para K = 0..10:
+    K= 0 (2^K=   1): ninguna
+    K= 1 (2^K=   2): ninguna
+    K= 2 (2^K=   4): ninguna
+    K= 3 (2^K=   8): ninguna
+    K= 4 (2^K=  16): Q=  11 (v=0, o=11, f(Q)=16)
+    K= 5 (2^K=  32): ninguna
+    K= 6 (2^K=  64): Q=  43 (v=0, o=43, f(Q)=64)
+    K= 7 (2^K= 128): Q= 102 (v=1, o=51, f(Q)=128)
+    K= 8 (2^K= 256): Q= 171 (v=0, o=171, f(Q)=256)
+    K= 9 (2^K= 512): ninguna
+    K=10 (2^K=1024): Q= 683 (v=0, o=683, f(Q)=1024)
+====================================================================
+FIN verificacion r01
