@@ -4,7 +4,7 @@ This repository is about the BB(6) cryptid 1RB1LA_0LC0RC_1LE1RD_1RE1RC_1LF0LA_--
 
 The full write-up is in Spanish, in docs/CRIPTIDO_S26_consolidado_pasos_0_6.md. It has the theorems with their proofs, the results, the first 12 verifiers and their hashes.
 
-This work is archived on Zenodo with DOI 10.5281/zenodo.25452004 (https://doi.org/10.5281/zenodo.25452004). If you use this work, please cite it with that DOI.
+This work is archived on Zenodo. Version 1.0.0 (steps 0 to 6) has DOI 10.5281/zenodo.25452004 and version 1.1.0 (steps 7 to 10) has DOI 10.5281/zenodo.25462298 (https://doi.org/10.5281/zenodo.25462298). If you use this work, please cite the version you used.
 
 The machine was found by sheep on 7 April 2026. Daniel Yuan worked out its rules and hipparcos reduced them to a single map. The equivalence with the machine is formalized in Lean in https://github.com/rwst/bbchallenge, and there is more on the wiki page https://wiki.bbchallenge.org/wiki/1RB1LA_0LC0RC_1LE1RD_1RE1RC_1LF0LA_---1LE. None of that is my work. For Q >= 2 write Q = o·2^v with o odd. The map is
 
