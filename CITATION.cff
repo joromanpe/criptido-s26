@@ -6,6 +6,7 @@ authors:
     given-names: "José Luis"
     orcid: "https://orcid.org/0009-0007-4342-1592"
 version: "1.0.0"
+doi: "10.5281/zenodo.25452004"
 date-released: "2026-12-20"
 license: MIT
 repository-code: "https://github.com/joromanpe/criptido-s26"
