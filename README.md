@@ -2,7 +2,7 @@
 
 This repository is about the BB(6) cryptid 1RB1LA_0LC0RC_1LE1RD_1RE1RC_1LF0LA_---1LE. I wanted to know exactly which numbers make the machine halt, and how few of them there are. It does not prove that the machine runs forever.
 
-The full write-up is in Spanish, in docs/CRIPTIDO_S26_consolidado_pasos_0_6.md. It has the theorems with their proofs, the results, the 12 verifiers and their hashes.
+The full write-up is in Spanish, in docs/CRIPTIDO_S26_consolidado_pasos_0_6.md. It has the theorems with their proofs, the results, the first 12 verifiers and their hashes.
 
 This work is archived on Zenodo with DOI 10.5281/zenodo.25452004 (https://doi.org/10.5281/zenodo.25452004). If you use this work, please cite it with that DOI.
 
@@ -36,6 +36,8 @@ level | families | density
 
 The ratio between levels settles around 0.765. Each 2-adic valuation v adds almost exactly 1/(2^(v+1) + 1) of the previous level, and those numbers add up to 0.76449978... [E]. Everything was checked node by node against plain brute force with no lemmas, for K between 200 and 400 at levels 1 to 10, and for 736 values of K between 401 and 6000 at levels 1 to 8. There was not a single mismatch.
 
+Version 1.1.0 adds steps 7 to 10, written up in Spanish in docs/CRIPTIDO_S26_pasos_7_10.md. Averaged over all numbers T, and not only over powers of 2, the law 1/(2^(v+1) + 1) is now a theorem, with the method Terras used for Collatz in 1976 [D]. On average each number has lambda ≈ 0.76 preimages, and the orbits that do not halt before 2^256 form thin separate threads rather than one big tangle: the 1969 seeds up to 2000 collapse into 212 threads, all merging below 81568 [E]. Back on the real trees of 2^K, the case v = 0 reduces exactly to a statement about residues mod 3 [D], and there is now a rigorous lower bound dens(n) >= (1/8)·(538/765)^(n-3) [D]. The matching upper bound is still open [H]. It runs into the same kind of equidistribution between powers of 2 and residues mod primes that blocks Collatz.
+
 My reading [H] is that each tree has about 5 nodes on average, out of the 2^K numbers below 2^K, while the orbit of 5 already has tens of thousands of digits. That says halting is very unlikely, but it is not a proof.
 
 To check it you only need python3 (3.11 or later, I tested it with 3.13) and sha256sum.
@@ -45,8 +47,8 @@ sha256sum -c SHA256SUMS
 sh verificar_todo.sh
 ```
 
-The first command checks that no file has changed. The second runs the 12 verifiers again and compares each output with the one saved in salidas/, which takes about 3 minutes. Each verifier can also be run on its own from verificadores/ with python3 -I.
+The first command checks that no file has changed. The second runs the 16 verifiers again and compares each output with the one saved in salidas/, which takes about 3 minutes. Each verifier can also be run on its own from verificadores/ with python3 -I.
 
-I directed this line of work (José Luis Román Pérez, ORCID 0009-0007-4342-1592) and it was done with help from AI. Gemini wrote the proofs of steps 1 to 6 and the exact generator. Claude proposed the statements of steps 1 to 3, went through every step looking for mistakes and wrote the independent checks, which are the files ending in _claude.py plus verificar_criptido_r00.py and verificar_criptido_r01_base.py. Everything marked [D] or [E] was checked by a second party and by running it.
+I directed this line of work (José Luis Román Pérez, ORCID 0009-0007-4342-1592) and it was done with help from AI. Gemini wrote the proofs of steps 1 to 10 and the exact generator. Claude proposed the statements of steps 1 to 3 and the tasks of steps 7 to 10, went through every step looking for mistakes and wrote the independent checks, which are the files ending in _claude.py plus verificar_criptido_r00.py and verificar_criptido_r01_base.py. Everything marked [D] or [E] was checked by a second party and by running it.
 
 The code is under the MIT license (LICENSE) and the documents under CC BY 4.0 (docs/LICENSE.md).
